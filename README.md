@@ -11,4 +11,4 @@ An interactive Power BI dashboard analyzing Virat Kohli's international cricket 
 - **Interactive Filters:** Filter stats by Format (ODI, Test, T20I) and Year Range (2008–2026).
 
 ## How to View Interactive Dashboard
-Download the `Virat_Kohli_Career_Dashboard.pbix` file from this repository and open it in **Power BI Desktop**.
+Download the `Virat Kohli Career Dashboard.pbix` file from this repository and open it in **Power BI Desktop**.
